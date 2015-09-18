@@ -1,7 +1,7 @@
 <h1>Ensimmäinen kerta</h1>
 <h3>println("teksti");</h3>
 println-funktio kirjoittaa annetun tekstin konsoliin. Huomaa, että tekstin tulee olla lainaus merkeissä.
-Esim. seuraava ohjelma kirjoittaa konsoliin tektin "Hei maailma!":
+Esim. seuraava ohjelma kirjoittaa konsoliin tekstin "Hei maailma!":
 <pre>println("Hei maailma!");</pre>
 
 <h3>size(leveys, korkeus);</h3>
