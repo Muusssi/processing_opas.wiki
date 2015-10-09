@@ -38,7 +38,7 @@ ellipse(100,250,ellipsien_halkaisja, ellipsien_halkaisja);
 ellipse(150,250,ellipsien_halkaisja, ellipsien_halkaisja);</pre>
 
 <h3>width ja height</h3>
-width (leveys) ja height (korkeus) -muuttujissa on tallessa piirtoikkunan levyes ja korkeus. Esim. seuraava ohjelma piirtää piirtoikkunan keslelle ellipsin joka täyttää koko ikkunan riippumatta siitä kuinka iso ikkuna on.
+width (leveys) ja height (korkeus) -muuttujissa on tallessa piirtoikkunan levyes ja korkeus. Esim. seuraava ohjelma piirtää piirtoikkunan keskelle ellipsin joka täyttää koko ikkunan riippumatta siitä kuinka iso ikkuna on.
 <pre>size(200,300); //Kokeile muuttaa ikkunan kokoa
 // ellipsin keskipiste on puolessa välissä
 ellipse(width/2, height/2, width, height);</pre>
