@@ -1,7 +1,7 @@
 Tämän muistilistan osia on jaettu hieman, jotta asiat olisivat jossakin järjestyksessä.
 
-[Piirtokomennot]
-[Hiiri-ja-Napit]
+[[Piirtokomennot]]
+[[Hiiri ja Napit]]
 
 <h3>println("teksti");</h3>
 println-funktio kirjoittaa annetun tekstin konsoliin. Huomaa, että tekstin tulee olla lainaus merkeissä.
