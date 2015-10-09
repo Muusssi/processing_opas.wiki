@@ -12,3 +12,8 @@ Muuttujien tarvitsee usein verrata toisiinsa. Kumpi on suurempi? Ovatko yhtä su
 <h3>Suurempi kuin <code>></code></h3>
 <code>(3 > 4)</code> on epätotta, <code>(4 > 3)</code> on totta ja <code>(4 > 4)</code> on epätotta.
 
+<h3>Pienempi tai yhtäsuuri kuin <code> <= </code></h3>
+<code>(3 <= 4)</code> on totta, <code>(4 <= 3)</code> on epätotta ja <code>(4 <= 4)</code> on totta.
+
+<h3>Suurempi tai yhtäsuuri kuin <code>>=</code></h3>
+<code>(3 >= 4)</code> on epätotta, <code>(4 >= 3)</code> on totta ja <code>(4 >= 4)</code> on totta.
