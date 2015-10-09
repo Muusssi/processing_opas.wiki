@@ -1,4 +1,3 @@
-<h1>Ensimmäinen kerta</h1>
 <h3>println("teksti");</h3>
 println-funktio kirjoittaa annetun tekstin konsoliin. Huomaa, että tekstin tulee olla lainaus merkeissä.
 Esim. seuraava ohjelma kirjoittaa konsoliin tektin "Hei maailma!":
@@ -98,9 +97,6 @@ stroke(200,0,0);       // punainen
 line(50,100,150,100);</pre>
 
 
-<h1>Toinen kerta</h1>
-
-
 <h3>triangle(kulma1x, kulma1y, kulma2x, kulma2y, kulma3x, kulma3y);</h3>
 triangle-funktio piirtää kolmion jonka kulmat ovat annetuissa pisteissä. Esim. seuraava ohjelma piirtää kaksi kolmiota.
 <pre>size(200,200);
@@ -165,5 +161,32 @@ void draw() {
   ellipse(width/2, height/2, mouseX, mouseY);
 }
 </pre>
+
+
+<h3>if</h3>
+<pre>if (ehto) {
+  ajetaan jos ehto täyttyy
+}</pre>
+if-komennon avulla voi ohjata mikä osa ohjelmasta ajetaan. if lauseessa sulkujen sisään kirjoitetan jokin ehto, joka täyttyy tai ei täyty. Jos ehto täyttyy aaltosulkeiden välissä olevat käskyt suoritetaan. Jos ehto ei täyty koko kohdan yli hypätään.
+Esim. seuraava ohjelma piirtää vihreitä ympyröitä hiiren kohdalle jos hiiri on yli 200 pikselin päässä vasemmasta reunasta ja jos hiiri on alle 100 pikselin päässä vasemmasta reunasta piirtää punaisia ympyröitä. Muulloin ei tehdä mitään.
+<pre>void setup() {
+  size(400, 300);
+}
+
+void draw() {
+  if (mouseX > 200) {
+    // Tämä tehdään vain jos ehto täyttyy
+    fill(0,200,0);
+    ellipse(mouseX, mouseY, 30, 30);
+  }
+  if (mouseX &lt 100) {
+    // Tämä tehdään vain jos toinen ehto täyttyy
+    fill(200,0,0);
+    ellipse(mouseX, mouseY, 30, 30);
+  }
+}</pre>
+
+<h3>vertaulut</h3>
+
 
 
