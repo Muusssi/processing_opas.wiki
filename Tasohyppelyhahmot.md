@@ -18,7 +18,7 @@ Tasohyppelyhahmoilla on muutama erityinen komento.
 
 <code>hahmo.liiku_oikealle();</code> liikuttaa hahmoa oikealle.
 
-<code>hahmo.hypi();</code> hahmo hyppää jos koskee maahan. Jos hyppy nopeutta ei muuta hahmot voivat hypätä reilun sadan pikselin korkeuteen.
+<code>hahmo.hyppy();</code> hahmo hyppää jos koskee maahan. Jos hyppy nopeutta ei muuta hahmot voivat hypätä reilun sadan pikselin korkeuteen.
 
 <code>hahmo.liiku_itsestaan(vasen_raja, oikea_raja);</code> hahmo liikku itsestään edestakaisin sivusuunnassa annetuissa rajoissa. 
 
