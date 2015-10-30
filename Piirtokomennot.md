@@ -80,7 +80,7 @@ ellipse(150,250,40,40);</pre>
 
 
 <h3>background(harmaanSävy); TAI background(punainen, vihreä, sininen);</h3>
-stroke-funktio asettaa taustavärin. Värit annetaan numeroina välillä 0-255. Katso lisää väreistä kohdasta 'fill'. Esim. seuraava ohjelma värittää taustavärin vaalean siniseksi.
+background-funktio asettaa taustavärin. Värit annetaan numeroina välillä 0-255. Katso lisää väreistä kohdasta 'fill'. Esim. seuraava ohjelma värittää taustavärin vaalean siniseksi.
 <pre>size(200,200);
 background(150,200,255);</pre>
 
