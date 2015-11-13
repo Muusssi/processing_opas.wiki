@@ -1,4 +1,4 @@
-Ohjelmien ohjaamiseen käytetään yleensä hiirtä ja näppäimistöä. Kun halutaan tietää missä käyttäjän hiiri osoittaa tai mitä painiketta on painettu voidaan käyttää näitä komentoja.
+Ohjelmien ohjaamiseen käytetään yleensä hiirtä ja näppäimistöä. Kun halutaan tietää missä käyttäjän hiiri osoittaa tai mitä painiketta on painettu voidaan käyttää näitä komentoja. Näitä komentoja voi käyttää vain ohjelmissa, joissa on <code>void setup() {}</code> ja <code>void draw() {}</code> funktiot.
 
 <h1>Hiiri</h1>
 
@@ -12,6 +12,40 @@ void draw() {
   ellipse(width/2, height/2, mouseX, mouseY);
 }
 </pre>
+
+<h3>mousePressed</h3>
+<code>mousePressed</code>-muuttujassa on tallessa tieto siitä onko, hiiren painike painettuna. Esim. seuraava ohjelma maalaa ruudun vihreäksi jos hiiren painiketta ei ole painettu ja harmaaksi jos jokin nappi on painettu.
+<pre>void setup() {
+  size(400,400);
+}
+
+void draw() {
+  if (mousePressed) {
+    background(0,200,0);
+  }
+  else {
+    background(200);
+  }
+}</pre>
+
+
+<h3>void mousePressed() {}</h3>
+<code>mousePressed() {}</code>-funktio ajetaan aina kun jotakin hiiren painiketta painetaan. Esim. seuraava ohjelma piirtää ympyrän ruudun keskelle ja jokaisella napin painalluksella kasvattaa ympyrän kokoa.
+<pre>int ympyran_koko = 1;
+void setup() {
+  size(400,400);
+}
+
+void draw() {
+  ellipse(width/2, height/2, ympyran_koko, ympyran_koko);
+}
+
+void mousePressed() {
+  // Kasvatetaan ympyrän kokoa yhdellä
+  ympyran_koko++;
+}</pre>
+
+
 
 <h1>Näppäimistö</h1>
 
