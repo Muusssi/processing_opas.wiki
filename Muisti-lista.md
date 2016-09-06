@@ -11,7 +11,7 @@ Esim. seuraava ohjelma kirjoittaa konsoliin tekstin "Hei maailma!":
 
 <h3>size(leveys, korkeus);</h3>
 size-funktio määärää piirtoikkunan koon eli sen leveyden ja korkeuden pikseleinä.
-Esim. seuraava ohjelma luo 400 pikseliä leveän ja 300 pikseliä korkean ikkunan:
+Esim. seuraava ohjelma luo 400 pikseliä leveän ja 500 pikseliä korkean ikkunan:
 <pre>size(400,500);</pre>
 
 
@@ -82,7 +82,7 @@ void draw() {
     fill(0,200,0);
     ellipse(mouseX, mouseY, 30, 30);
   }
-  if (mouseX &lt 200) {
+  if (mouseX &lt; 200) {
     // Tämä tehdään vain jos toinen ehto täyttyy
     fill(200,0,0);
     ellipse(mouseX, mouseY, 30, 30);
