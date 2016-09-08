@@ -1,4 +1,4 @@
-Ohjelmien ohjaamiseen käytetään yleensä hiirtä ja näppäimistöä. Kun halutaan tietää missä käyttäjän hiiri osoittaa tai mitä painiketta on painettu voidaan käyttää näitä komentoja. Näitä komentoja voi käyttää vain ohjelmissa, joissa on <code>void setup() {}</code> ja <code>void draw() {}</code> funktiot.
+Ohjelmien ohjaamiseen käytetään yleensä hiirtä ja näppäimistöä. Kun halutaan tietää missä käyttäjän hiiri osoittaa tai mitä painiketta on painettu voidaan käyttää näitä komentoja. Näitä komentoja voi käyttää vain ohjelmissa, joissa on `processing void setup() {}` ja <code>void draw() {}</code> funktiot.
 
 <h1>Hiiri</h1>
 
