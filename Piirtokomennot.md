@@ -15,11 +15,11 @@ line-funktio piirtää viivan kahden annetun pisteen välille.
 Esim. seurava ohjelma piirtää ikkunaan päättömän tikku-ukon
 ```processing
 size(300,400);
-line(50,50,150,125);   // vasen käsi
-line(250,50,150,125);  // oikea käsi
-line(150,100,150,250); // varatalo
-line(150,250,75,350);   // vasen jalka
-line(150,250,225,350);  // oikea jalka
+line(50, 50, 150, 125);   // vasen käsi
+line(250, 50, 150, 125);  // oikea käsi
+line(150, 100, 150, 250); // varatalo
+line(150, 250, 75, 350);   // vasen jalka
+line(150, 250, 225, 350);  // oikea jalka
 ```
 
 <h3>ellipse(keskusX, keskusY, leveys, korkeus);</h3>
