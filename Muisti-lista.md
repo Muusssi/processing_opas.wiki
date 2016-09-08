@@ -97,7 +97,8 @@ else {
   suoritetaan jos ehto ei täytty
 }</pre>
 Esim. edellinen ohjelma voidaan kirjoittaa myös näin.
-<pre>void setup() {
+```processing
+void setup() {
   size(400, 300);
 }
 
@@ -112,5 +113,5 @@ void draw() {
     fill(200,0,0);
     ellipse(mouseX, mouseY, 30, 30);
   }
-}</pre>
+}```
 
