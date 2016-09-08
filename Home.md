@@ -1,7 +1,7 @@
 Tervetuloa processing oppaan wikiin!
 
 <h2>Piirtokomennot</h2>
-[[Piirtokomennot#line]]
+[[Piirtokomennot#line]](Piirtokomennot)
 <ul>
   <li><a href="#line">line()</a></li>
   <li><a href="#ellipse">ellipse()</a></li>
