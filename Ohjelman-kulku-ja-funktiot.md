@@ -1,3 +1,25 @@
+
+<a name="setup"></a>
+<a name="draw"></a>
+<h3>setup() {} ja draw() {}</h3>
+setup- ja draw-funktioita tarvitaan kun halutaan tehdä ohjelmia, jotka eivät pääty heti kun kaikki komennot on suoritettu. Niitä tarvitaan myös kaikissa interaktiivissa ohjelmissa. Ensiksi määritellään <code>setup()</code> eli valmistelu funktio. setup-funktioon kirjoitetaan koodi, joka suoritetaan ohjelman aluksi valmisteluna. Esimerkiksi <code>size()</code> pitää määrittää setup-funktiossa. <code>draw()</code> eli piirrä funktion sisältö ajetaan uudestaan ja uudestaan, joten sen avulla voidaan esimerkiksi animoida.
+Esim. seuraava ohjelma käyttää setup() ja draw() funktioita ja piirtää ympyröitä kursorin osoittaamaan kohtaan.
+```processing
+// valmistelut
+void setup() {
+  size(400, 300);
+}
+
+// uudelleen ja uudellen ajettava koodi
+void draw() {
+  // piirtää ympyrän kursorin kohdalle
+  ellipse(mouseX, mouseY, 30, 30);
+}
+```
+
+
+
+<a name="if"></a>
 <h3>if ja else</h3>
 ```processing
 if (ehto) {
@@ -24,7 +46,7 @@ void draw() {
   }
 }
 ```
-
+<a name="else"></a>
 If-komennon kanssa voidaan käyttää myös else-komentoa, joka määrä mitä tehdään jos if-komennon ehto ei täyty.
 ```processing
 if (ehto) {
