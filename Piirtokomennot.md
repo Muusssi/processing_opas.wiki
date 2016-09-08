@@ -13,12 +13,14 @@
 <a name="line"></a>
 line-funktio piirtää viivan kahden annetun pisteen välille.
 Esim. seurava ohjelma piirtää ikkunaan päättömän tikku-ukon
-<pre>size(300,400);
+```processing
+size(300,400);
 line(50,50,150,125);   // vasen käsi
 line(250,50,150,125);  // oikea käsi
 line(150,100,150,250); // varatalo
 line(150,250,75,350);   // vasen jalka
-line(150,250,225,350);  // oikea jalka</pre>
+line(150,250,225,350);  // oikea jalka
+```
 
 <h3>ellipse(keskusX, keskusY, leveys, korkeus);</h3>
 <a name="ellipse"></a>
