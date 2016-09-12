@@ -1,6 +1,12 @@
 Tervetuloa Processing oppaaseen!
 Tämä wiki on suomen kielinen ohjekirja Processing ohjelmointi kielen perusteisiin.
+Nämä ohjeet on ensisijaisesti suunnattu tiettyja lasten ohjelmointikerhoja varten. Lisää ohjeita:
+<ul>
+  <a href="https://processing.org/reference/">Prosessingin oma dokumnetaatio</a> (englanniksi)
+  <a href="http://write.flossmanuals.net/processing-suomeksi/">Toinen suomen kielinen ohjekirja</a>
+</ul>
 
+<h1>Muistilista:</h1>
 
 <h2><a href="https://github.com/Muusssi/processing_opas/wiki/Piirtokomennot">Piirtokomennot</a></h2>
 <ul>
@@ -24,6 +30,8 @@ Tämä wiki on suomen kielinen ohjekirja Processing ohjelmointi kielen perusteis
 <ul>
   <li><a href="https://github.com/Muusssi/processing_opas/wiki/Muuttujat#width">width</a></li>
   <li><a href="https://github.com/Muusssi/processing_opas/wiki/Muuttujat#height">height</a></li>
+  <li><a href="https://github.com/Muusssi/processing_opas/wiki/Muuttujat#mouseX">mouseX</a></li>
+  <li><a href="https://github.com/Muusssi/processing_opas/wiki/Muuttujat#mouseY">mouseY</a></li>
 </ul>
 
 <h2><a href="https://github.com/Muusssi/processing_opas/wiki/Ohjelman-kulku-ja-funktiot">Ohjelman kulku ja funktiot</a></h2>

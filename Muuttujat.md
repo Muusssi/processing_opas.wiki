@@ -61,6 +61,19 @@ size(200,300); //Kokeile muuttaa ikkunan kokoa
 ellipse(width/2, height/2, width, height);
 ```
 
+<a name="mouseX"></a>
+<a name="mouseY"></a>
+<h3>mouseX ja mouseY</h3>
+mouseX ja mouseY -muuttujissa on tallessa kursorin (eli hiiren) sen hetkiset koordinaatit. Esim. seuraava ohjelma piirtää piirtoikkunan keskelle ellipsejä, joiden korkeus riippuu kursorin etäisyydesta ylä reunasta ja leveys korsorin etäisyydesta ikkunan vasemmasta reunasta.
+```processing
+void setup() {
+  size(400,400);
+}
+
+void draw() {
+  ellipse(width/2, height/2, mouseX, mouseY);
+}
+
 
 
 
