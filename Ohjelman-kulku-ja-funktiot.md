@@ -39,7 +39,7 @@ void draw() {
     fill(0,200,0);
     ellipse(mouseX, mouseY, 30, 30);
   }
-  if (mouseX &lt; 200) {
+  if (mouseX < 200) {
     // Tämä tehdään vain jos toinen ehto täyttyy
     fill(200,0,0);
     ellipse(mouseX, mouseY, 30, 30);
