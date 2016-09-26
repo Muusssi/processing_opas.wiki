@@ -24,7 +24,10 @@ Nämä ohjeet on ensisijaisesti suunnattu tiettyja lasten ohjelmointikerhoja var
 <h4>Tyyppejä</h4>
 <ul>
   <li><a href="https://github.com/Muusssi/processing_opas/wiki/Muuttujat#int">int</a></li>
+  <li><a href="https://github.com/Muusssi/processing_opas/wiki/Muuttujat#float">float</a></li>
+  <li><a href="https://github.com/Muusssi/processing_opas/wiki/Muuttujat#boolean">boolean</a></li>
   <li><a href="https://github.com/Muusssi/processing_opas/wiki/Muuttujat#String">String</a></li>
+  <li><a href="https://github.com/Muusssi/processing_opas/wiki/Kuvat#PImage">PImage</a></li>
 </ul>
 <h4>Hyödyllisiä muuttujia</h4>
 <ul>
@@ -32,6 +35,7 @@ Nämä ohjeet on ensisijaisesti suunnattu tiettyja lasten ohjelmointikerhoja var
   <li><a href="https://github.com/Muusssi/processing_opas/wiki/Muuttujat#height">height</a></li>
   <li><a href="https://github.com/Muusssi/processing_opas/wiki/Muuttujat#mouseX">mouseX</a></li>
   <li><a href="https://github.com/Muusssi/processing_opas/wiki/Muuttujat#mouseY">mouseY</a></li>
+  <li><a href="https://github.com/Muusssi/processing_opas/wiki/Muuttujat#mousePressed">mousePressed</a></li>
 </ul>
 
 <h2><a href="https://github.com/Muusssi/processing_opas/wiki/Ohjelman-kulku-ja-funktiot">Ohjelman kulku ja funktiot</a></h2>
@@ -40,6 +44,13 @@ Nämä ohjeet on ensisijaisesti suunnattu tiettyja lasten ohjelmointikerhoja var
   <li><a href="https://github.com/Muusssi/processing_opas/wiki/Ohjelman-kulku-ja-funktiot#draw">draw()</a></li>
   <li><a href="https://github.com/Muusssi/processing_opas/wiki/Ohjelman-kulku-ja-funktiot#if">if</a></li>
   <li><a href="https://github.com/Muusssi/processing_opas/wiki/Ohjelman-kulku-ja-funktiot#else">else</a></li>
+</ul>
+
+<h2><a href="https://github.com/Muusssi/processing_opas/wiki/Kuvat">Kuvat</a></h2>
+<ul>
+  <li><a href="https://github.com/Muusssi/processing_opas/wiki/Kuvat#PImage">PImage</a></li>
+  <li><a href="https://github.com/Muusssi/processing_opas/wiki/Kuvat#loadImage">loadImage</a></li>
+  <li><a href="https://github.com/Muusssi/processing_opas/wiki/Kuvat#image">image</a></li>
 </ul>
 
 
