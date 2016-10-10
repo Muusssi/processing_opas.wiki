@@ -1,7 +1,7 @@
 Ohjelmoinnissa on kätevää se, että muiden tekemiä valmiita ohjelman osia voi hyödyntää, eikä kaikkea aina tarvitse osata tai viitsiä tehdä itse. Tuomalla tasohyppelypelikirajaston ohjelmaasi saat käyttöösi tällä sivulla esiteltävät metodit.
 
 <h3>Asentaminen</h3>
-Lataa kirjasto (tasohyppely.zip) [täältä](https://github.com/Muusssi/processing_opas/releases/tag/hahmo-3.0) ja pura se processingin sketchbook:in kansioon libraries (Yleensä Windows: <code>My Documents/Processing/libraries</code> & OSX: <code>~/Documents/Processing/libraries</code>). Käynnistä vielä Prosessing editori uudestaan, jotta se havaitsee uuden kirjaston.
+Lataa kirjasto (tasohyppely.zip) [täältä](https://github.com/Muusssi/processing_opas/releases/tag/hahmo-3.1) ja pura se processingin sketchbook:in kansioon libraries (Yleensä Windows: <code>My Documents/Processing/libraries</code> & OSX: <code>~/Documents/Processing/libraries</code>). Käynnistä vielä Prosessing editori uudestaan, jotta se havaitsee uuden kirjaston.
 
 
 <h3>Käyttö</h3>
@@ -53,7 +53,7 @@ Uusi tasohyppelyhahmo luodaan näin:
 ```processing
 Tasohyppelyhahmo hahmo = pelikentta.luo_tasohyppelyhahmo(loadImage("kuva.png"));
 ```
-Jokaisella hahmolla on siis oma kuva. Se voi olla periaatteessa mikä tahansa kuva, mutta sen kannattaa olla melko pieni (~100 pikseliä korkea). [Täältä](https://github.com/Muusssi/processing_opas/blob/master/Hahmoja) voit ladata neljä sopivaa kokeiluhahmoa: <code>kala.png</code>, <code>velho.png</code>, <code>tiikeri.png</code> ja <code>otus.png</code>
+Jokaisella hahmolla on siis oma kuva. Se voi olla periaatteessa mikä tahansa kuva, mutta sen kannattaa olla melko pieni (~100 pikseliä korkea). [Täältä](https://github.com/Muusssi/processing_opas/blob/master/Hahmoja/data) voit ladata neljä sopivaa kokeiluhahmoa: <code>kala.png</code>, <code>velho.png</code>, <code>tiikeri.png</code> ja <code>otus.png</code>
 
 Tasohyppelyhahmoilla on tällaisia metodeita:
 
