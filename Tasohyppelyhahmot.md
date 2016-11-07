@@ -1,7 +1,8 @@
 Ohjelmoinnissa on kätevää se, että muiden tekemiä valmiita ohjelman osia voi hyödyntää, eikä kaikkea aina tarvitse osata tai viitsiä tehdä itse. Tuomalla tasohyppelypelikirajaston ohjelmaasi saat käyttöösi tällä sivulla esiteltävät metodit.
 
 <h3>Asentaminen</h3>
-Lataa kirjasto (tasohyppely.zip) [täältä](https://github.com/Muusssi/processing_opas/releases/tag/hahmo-3.1) ja pura se processingin sketchbook:in kansioon libraries (Yleensä Windows: <code>My Documents/Processing/libraries</code> & OSX: <code>~/Documents/Processing/libraries</code>). Käynnistä vielä Prosessing editori uudestaan, jotta se havaitsee uuden kirjaston.
+Kirjaston uusin versio on 3.2 ja nämä ohjeet koskevat tätä versiota.
+Lataa kirjasto (tasohyppely.zip) [täältä](https://github.com/Muusssi/processing_opas/releases/tag/hahmo-3.2) ja pura se processingin sketchbook:in kansioon libraries (Yleensä Windows: <code>My Documents/Processing/libraries</code> & OSX: <code>~/Documents/Processing/libraries</code>). Käynnistä vielä Prosessing editori uudestaan, jotta se havaitsee uuden kirjaston.
 
 
 <h3>Käyttö</h3>
@@ -45,6 +46,10 @@ piirra_tausta() metodi piirtää pelikentän taustan, jos kuva on annettu.
 <a name="pelikentta.mouse_y()"></a>
 <h4>pelikentta.mouse_x(); ja pelikentta.mouse_y();</h4>
 mouse_x() ja mouse_y() metodit palauttavat kursorin osoittaman pisteen pelikentän koordinaateissa.
+
+<a name="pelikentta.piirra_naytolle()"></a>
+<h4>pelikentta.mouse_x(); ja pelikentta.mouse_y();</h4>
+Tämän komennon jälkeen piirrettävät asiat piirretään näytön (eli ei pelimaailman) koordinaatistoon. Pelimailman koordinaatistoon siirrytään heti kun jotain pelimaailmassa piiretään.
 
 
 <a name="Tasohyppelyhahmo"></a>
@@ -100,6 +105,9 @@ Tasohyppelyhahmoilla on tällaisia metodeita:
 
 Tasohyppelypeli tarvitsee myös tasoja. Tasojen päällä voi liikkua. Uusi taso määritellään komenolla <code>pelikentta.luo_taso(sivulle, korkeus_pohjasta, pituus_oikealle);</code> Tasot piirretään komenolla <code>pelikentta.piirra_tasot();</code>. Tasoilla on myös muutama oma metodi:
 
+<a name="Taso.oletus_paksuus()"></a>
+<code>Taso.oletus_paksuus(uusi_oletus_paksuus);</code> muuttaa kaikkien sen kutsumisen jälkeen luotavien tasojen paksuutta. Oletus paksuus on 3.
+
 <a name="taso.poista()"></a>
 <code>taso.poista();</code> poistaa tason pelikentältä.
 
@@ -120,6 +128,10 @@ Tasohyppelypeli tarvitsee myös tasoja. Tasojen päällä voi liikkua. Uusi taso
 <a name="Seina"></a>
 <h3>Seina</h3>
 Seinät ovat kuten tasot, mutta pystyssä.
+
+<a name="Seina.oletus_paksuus()"></a>
+<code>Seina.oletus_paksuus(uusi_oletus_paksuus);</code> muuttaa kaikkien sen kutsumisen jälkeen luotavien seinien paksuutta. Oletus paksuus on 3.
+
 
 <a name="seina.poista()"></a>
 <code>seina.poista();</code> poistaa seinän pelikentältä.
