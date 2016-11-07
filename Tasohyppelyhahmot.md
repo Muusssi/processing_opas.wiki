@@ -48,7 +48,7 @@ piirra_tausta() metodi piirtää pelikentän taustan, jos kuva on annettu.
 mouse_x() ja mouse_y() metodit palauttavat kursorin osoittaman pisteen pelikentän koordinaateissa.
 
 <a name="pelikentta.piirra_naytolle()"></a>
-<h4>pelikentta.mouse_x(); ja pelikentta.mouse_y();</h4>
+<h4>pelikentta.piirra_naytolle();</h4>
 Tämän komennon jälkeen piirrettävät asiat piirretään näytön (eli ei pelimaailman) koordinaatistoon. Pelimailman koordinaatistoon siirrytään heti kun jotain pelimaailmassa piiretään.
 
 
