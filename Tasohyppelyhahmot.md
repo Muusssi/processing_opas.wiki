@@ -14,7 +14,7 @@ import hahmot.*;</code>. Kirjaston mukana saat käyttöösi neljä uutta luokkaa
 Tämä komento luo uuden pelikentän ja tallettaa sen muuttujaan pelikentta. Haluttaessa kentälle voidaan antaa mitat tai taustakuva, jolloin kentän koko on taustakuvan koko.
 ```processing
 Pelikentta pelikentta = new Pelikentta(this, 2000, 1000);
-```
+´´´
 
 Pelikenttällä on seuraavia metodeita: (huomaa, että pelikentän koordinaatistoa on muutettu siten, että y-akseli alkaa maasta ja kasvaa ylöspäin)
 
